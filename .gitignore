@@ -1,0 +1,54 @@
+# Credenciales y secretos
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+/.aws/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+playwright-report/
+test-results/
+
+# Django
+*.sqlite3
+media/
+staticfiles/
+
+# Bibliografia y almacenamiento privado
+bibliography/
+storage/
+uploads/
+backups/
+*.dump
+
+# Editores y herramientas
+.vscode/
+.idea/
+*.log
+*.swp
+
+# Sistemas operativos
+.DS_Store
+Thumbs.db
+
+# Archivo de entrega local
+/Gobernatik.rar

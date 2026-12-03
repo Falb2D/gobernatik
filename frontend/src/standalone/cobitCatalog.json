@@ -1,0 +1,2273 @@
+{
+  "domains": [
+    {
+      "code": "EDM",
+      "name": "Evaluar, Dirigir y Monitorear",
+      "area": "Gobierno de TI",
+      "description": "Dominio de gobierno donde el directorio evalúa opciones estratégicas, dirige a la alta dirección y monitorea el logro de la estrategia y los objetivos."
+    },
+    {
+      "code": "APO",
+      "name": "Alinear, Planificar y Organizar",
+      "area": "Gestión de TI",
+      "description": "Aborda la organización general, la estrategia y las actividades de soporte para Información y Tecnología (I&T)."
+    },
+    {
+      "code": "BAI",
+      "name": "Construir, Adquirir e Implementar",
+      "area": "Gestión de TI",
+      "description": "Trata sobre la definición, adquisición e implementación de soluciones de I&T y su integración en los procesos del negocio."
+    },
+    {
+      "code": "DSS",
+      "name": "Entregar, Dar Servicio y Soporte",
+      "area": "Gestión de TI",
+      "description": "Aborda la entrega operativa y el soporte de los servicios de I&T, incluida la seguridad y la continuidad operativa."
+    },
+    {
+      "code": "MEA",
+      "name": "Monitorear, Evaluar y Valorar",
+      "area": "Gestión de TI",
+      "description": "Aborda la evaluación del desempeño y la conformidad de I&T con objetivos internos, controles internos y requisitos externos."
+    }
+  ],
+  "capability_levels": [
+    {
+      "level": 0,
+      "name": "Incompleto",
+      "short": "Nivel 0",
+      "description": "Falta de capacidad básica o enfoque incompleto para abordar el propósito del objetivo de gobierno o gestión."
+    },
+    {
+      "level": 1,
+      "name": "Inicial / Ejecutado",
+      "short": "Nivel 1",
+      "description": "El proceso logra más o menos su propósito mediante un conjunto incompleto o ad-hoc de actividades poco organizadas."
+    },
+    {
+      "level": 2,
+      "name": "Gestionado",
+      "short": "Nivel 2",
+      "description": "El proceso se ejecuta de forma más organizada, planificada y monitoreada, con productos de trabajo establecidos y controlados."
+    },
+    {
+      "level": 3,
+      "name": "Establecido",
+      "short": "Nivel 3",
+      "description": "El proceso alcanza su propósito de forma organizada utilizando activos y estándares organizacionales definidos y consistentes."
+    },
+    {
+      "level": 4,
+      "name": "Predecible",
+      "short": "Nivel 4",
+      "description": "El proceso alcanza su propósito de forma bien definida, su desempeño se mide cuantitativamente y opera dentro de límites predecibles."
+    },
+    {
+      "level": 5,
+      "name": "Optimizado",
+      "short": "Nivel 5",
+      "description": "El proceso logra su propósito de manera bien definida, su rendimiento se mide para mejorar continuamente e impulsar innovación."
+    }
+  ],
+  "rating_scale": [
+    {
+      "code": "N",
+      "name": "No logrado",
+      "range": "0% – 15%",
+      "score": 0.0,
+      "description": "Existe poca o ninguna evidencia de logro del atributo o práctica definida."
+    },
+    {
+      "code": "P",
+      "name": "Parcialmente logrado",
+      "range": "15% – 50%",
+      "score": 0.35,
+      "description": "Existe alguna evidencia de enfoque y logro parcial; aspectos impredecibles."
+    },
+    {
+      "code": "L",
+      "name": "Ampliamente logrado",
+      "range": "50% – 85%",
+      "score": 0.72,
+      "description": "Enfoque sistemático y logro significativo con debilidades menores."
+    },
+    {
+      "code": "F",
+      "name": "Totalmente logrado",
+      "range": "85% – 100%",
+      "score": 1.0,
+      "description": "Enfoque completo, sistemático y totalmente evidenciado sin debilidades."
+    }
+  ],
+  "enterprise_goals": [
+    {
+      "code": "EG01",
+      "dimension": "Financiera",
+      "name": "Portafolio de productos y servicios competitivos"
+    },
+    {
+      "code": "EG02",
+      "dimension": "Financiera",
+      "name": "Riesgos de negocio gestionados"
+    },
+    {
+      "code": "EG03",
+      "dimension": "Financiera",
+      "name": "Cumplimiento con leyes y regulaciones externas"
+    },
+    {
+      "code": "EG04",
+      "dimension": "Financiera",
+      "name": "Calidad de la información financiera"
+    },
+    {
+      "code": "EG05",
+      "dimension": "Cliente",
+      "name": "Cultura de servicio orientada al cliente"
+    },
+    {
+      "code": "EG06",
+      "dimension": "Cliente",
+      "name": "Continuidad y disponibilidad del servicio de negocio"
+    },
+    {
+      "code": "EG07",
+      "dimension": "Cliente",
+      "name": "Calidad de la información de gestión"
+    },
+    {
+      "code": "EG08",
+      "dimension": "Interna",
+      "name": "Optimización de la funcionalidad de procesos internos"
+    },
+    {
+      "code": "EG09",
+      "dimension": "Interna",
+      "name": "Optimización de los costos de procesos de negocio"
+    },
+    {
+      "code": "EG10",
+      "dimension": "Interna",
+      "name": "Habilidades, motivación y productividad del personal"
+    },
+    {
+      "code": "EG11",
+      "dimension": "Interna",
+      "name": "Cumplimiento con políticas internas"
+    },
+    {
+      "code": "EG12",
+      "dimension": "Crecimiento",
+      "name": "Programas de transformación digital gestionados"
+    },
+    {
+      "code": "EG13",
+      "dimension": "Crecimiento",
+      "name": "Innovación en productos y negocios"
+    }
+  ],
+  "alignment_goals": [
+    {
+      "code": "AG01",
+      "dimension": "Financiera",
+      "name": "Cumplimiento y soporte de I&T para el cumplimiento regulatorio del negocio"
+    },
+    {
+      "code": "AG02",
+      "dimension": "Financiera",
+      "name": "Riesgo gestionado relacionado con I&T"
+    },
+    {
+      "code": "AG03",
+      "dimension": "Financiera",
+      "name": "Beneficios realizados del portafolio de inversiones y servicios de I&T"
+    },
+    {
+      "code": "AG04",
+      "dimension": "Financiera",
+      "name": "Calidad de la información financiera relacionada con tecnología"
+    },
+    {
+      "code": "AG05",
+      "dimension": "Cliente",
+      "name": "Entrega de servicios de I&T en línea con los requisitos del negocio"
+    },
+    {
+      "code": "AG06",
+      "dimension": "Cliente",
+      "name": "Agilidad para convertir requisitos de negocio en soluciones operativas"
+    },
+    {
+      "code": "AG07",
+      "dimension": "Interna",
+      "name": "Seguridad de la información, infraestructura de procesamiento y aplicaciones, y privacidad"
+    },
+    {
+      "code": "AG08",
+      "dimension": "Interna",
+      "name": "Habilitación y soporte de procesos de negocio mediante integración de aplicaciones y tecnología"
+    },
+    {
+      "code": "AG09",
+      "dimension": "Interna",
+      "name": "Entrega de programas a tiempo, dentro del presupuesto y cumpliendo estándares de calidad"
+    },
+    {
+      "code": "AG10",
+      "dimension": "Interna",
+      "name": "Calidad de la información de gestión de I&T"
+    },
+    {
+      "code": "AG11",
+      "dimension": "Interna",
+      "name": "Cumplimiento de I&T con políticas internas"
+    },
+    {
+      "code": "AG12",
+      "dimension": "Crecimiento",
+      "name": "Personal competente y motivado con entendimiento mutuo de tecnología y negocio"
+    },
+    {
+      "code": "AG13",
+      "dimension": "Crecimiento",
+      "name": "Conocimiento, experiencia e iniciativas para innovación de negocio"
+    }
+  ],
+  "eg_to_ag": {
+    "EG01": ["AG03", "AG05", "AG06", "AG13"],
+    "EG02": ["AG02", "AG07", "AG11"],
+    "EG03": ["AG01", "AG02", "AG07", "AG11"],
+    "EG04": ["AG04", "AG10"],
+    "EG05": ["AG05", "AG06", "AG08"],
+    "EG06": ["AG02", "AG05", "AG07"],
+    "EG07": ["AG04", "AG10"],
+    "EG08": ["AG06", "AG08", "AG09"],
+    "EG09": ["AG03", "AG04", "AG08"],
+    "EG10": ["AG12"],
+    "EG11": ["AG01", "AG11"],
+    "EG12": ["AG03", "AG06", "AG08", "AG09", "AG13"],
+    "EG13": ["AG06", "AG12", "AG13"]
+  },
+  "objectives": [
+    {
+      "code": "EDM01",
+      "domain": "EDM",
+      "area": "Gobierno",
+      "name": "Asegurar el establecimiento y mantenimiento del marco de gobierno",
+      "purpose": "Proporcionar un enfoque consistente integrado y alineado con el enfoque de gobierno corporativo.",
+      "description": "Analizar y articular los requisitos para el gobierno de la I&T empresarial y establecer estructuras, principios, procesos y prácticas con claridad de responsabilidades y autoridad.",
+      "alignment_goals": ["AG01", "AG03", "AG11"],
+      "practices": [
+        {
+          "code": "EDM01.01",
+          "name": "Evaluar el sistema de gobierno"
+        },
+        {
+          "code": "EDM01.02",
+          "name": "Dirigir el sistema de gobierno"
+        },
+        {
+          "code": "EDM01.03",
+          "name": "Monitorear el sistema de gobierno"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de principios de gobierno de TI aprobados y revisados anualmente",
+        "Nivel de cumplimiento de acuerdos del Comité de Gobierno de TI"
+      ]
+    },
+    {
+      "code": "EDM02",
+      "domain": "EDM",
+      "area": "Gobierno",
+      "name": "Asegurar la entrega de beneficios",
+      "purpose": "Asegurar el valor óptimo de las iniciativas, servicios y activos habilitados por I&T a un costo óptimo.",
+      "description": "Optimizar la contribución de valor al negocio desde los procesos de negocio, servicios y activos de I&T resultantes de las inversiones tecnológicas.",
+      "alignment_goals": ["AG03", "AG04", "AG05"],
+      "practices": [
+        {
+          "code": "EDM02.01",
+          "name": "Establecer el sistema de gestión de valor objetivo"
+        },
+        {
+          "code": "EDM02.02",
+          "name": "Evaluar la optimización del valor"
+        },
+        {
+          "code": "EDM02.03",
+          "name": "Dirigir la optimización del valor"
+        },
+        {
+          "code": "EDM02.04",
+          "name": "Monitorear la optimización del valor"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de inversiones de TI que alcanzan los beneficios esperados",
+        "Retorno de inversión (ROI) del portafolio de proyectos digitales"
+      ]
+    },
+    {
+      "code": "EDM03",
+      "domain": "EDM",
+      "area": "Gobierno",
+      "name": "Asegurar la optimización del riesgo",
+      "purpose": "Asegurar que el riesgo empresarial relacionado con I&T no exceda el apetito y la tolerancia al riesgo.",
+      "description": "Asegurar que el apetito y la tolerancia al riesgo de la empresa sean comprendidos, articulados y comunicados, y que los riesgos de valor de I&T sean identificados y gestionados.",
+      "alignment_goals": ["AG02", "AG07", "AG11"],
+      "practices": [
+        {
+          "code": "EDM03.01",
+          "name": "Evaluar la gestión del riesgo"
+        },
+        {
+          "code": "EDM03.02",
+          "name": "Dirigir la gestión del riesgo"
+        },
+        {
+          "code": "EDM03.03",
+          "name": "Monitorear la gestión del riesgo"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de riesgos críticos de TI dentro del apetito de riesgo aprobado",
+        "Frecuencia de revisión de riesgos de TI por el directorio"
+      ]
+    },
+    {
+      "code": "EDM04",
+      "domain": "EDM",
+      "area": "Gobierno",
+      "name": "Asegurar la optimización de recursos",
+      "purpose": "Asegurar que las necesidades de recursos de la empresa se satisfagan de forma óptima y eficiente.",
+      "description": "Asegurar que capacidades adecuadas y suficientes relacionadas con I&T (personas, procesos y tecnología) estén disponibles para apoyar eficazmente los objetivos empresariales.",
+      "alignment_goals": ["AG03", "AG04", "AG12"],
+      "practices": [
+        {
+          "code": "EDM04.01",
+          "name": "Evaluar la gestión de recursos"
+        },
+        {
+          "code": "EDM04.02",
+          "name": "Dirigir la gestión de recursos"
+        },
+        {
+          "code": "EDM04.03",
+          "name": "Monitorear la gestión de recursos"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de asignación de recursos críticos según plan estratégico",
+        "Desviación presupuestal de recursos y capacidades de TI"
+      ]
+    },
+    {
+      "code": "EDM05",
+      "domain": "EDM",
+      "area": "Gobierno",
+      "name": "Asegurar el compromiso de las partes interesadas",
+      "purpose": "Asegurar que las partes interesadas apoyen la estrategia de I&T y que la comunicación sea transparente.",
+      "description": "Asegurar que la medición e informes de desempeño y conformidad de I&T sean transparentes, con aprobación de metas, métricas y acciones correctivas por las partes interesadas.",
+      "alignment_goals": ["AG01", "AG05", "AG10"],
+      "practices": [
+        {
+          "code": "EDM05.01",
+          "name": "Evaluar los requisitos de compromiso de las partes interesadas"
+        },
+        {
+          "code": "EDM05.02",
+          "name": "Dirigir el compromiso, comunicación e informes a partes interesadas"
+        },
+        {
+          "code": "EDM05.03",
+          "name": "Monitorear el compromiso de las partes interesadas"
+        }
+      ],
+      "metrics": [
+        "Índice de satisfacción de stakeholders con la transparencia de reportes de TI",
+        "Cumplimiento del calendario de informes al directorio y reguladores"
+      ]
+    },
+    {
+      "code": "APO01",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar el marco de gestión de I&T",
+      "purpose": "Implementar un enfoque de gestión consistente que permita cumplir los requisitos de gobierno.",
+      "description": "Diseñar el sistema de gestión de I&T empresarial basándose en los objetivos empresariales y en estructuras organizativas, políticas, roles, responsabilidades y cultura.",
+      "alignment_goals": ["AG01", "AG11", "AG12"],
+      "practices": [
+        {
+          "code": "APO01.01",
+          "name": "Diseñar el sistema de gestión de I&T empresarial"
+        },
+        {
+          "code": "APO01.02",
+          "name": "Comunicar objetivos, dirección y decisiones de gestión"
+        },
+        {
+          "code": "APO01.03",
+          "name": "Implementar procesos de gestión y matrices RACI"
+        },
+        {
+          "code": "APO01.04",
+          "name": "Definir e implementar estructuras organizacionales"
+        },
+        {
+          "code": "APO01.05",
+          "name": "Establecer roles y responsabilidades de I&T"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de políticas de TI vigentes y aprobadas",
+        "Porcentaje de roles críticos con responsabilidades RACI definidas"
+      ]
+    },
+    {
+      "code": "APO02",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar la estrategia",
+      "purpose": "Apoyar la estrategia de transformación digital de la organización y entregar el valor deseado mediante una hoja de ruta.",
+      "description": "Proporcionar una visión holística del entorno actual de negocio e I&T, la dirección futura y las iniciativas requeridas para migrar al entorno futuro deseado.",
+      "alignment_goals": ["AG03", "AG05", "AG06", "AG13"],
+      "practices": [
+        {
+          "code": "APO02.01",
+          "name": "Entender el contexto y dirección empresarial"
+        },
+        {
+          "code": "APO02.02",
+          "name": "Evaluar las capacidades actuales y el desempeño"
+        },
+        {
+          "code": "APO02.03",
+          "name": "Definir las capacidades digitales objetivo"
+        },
+        {
+          "code": "APO02.04",
+          "name": "Realizar análisis de brechas y definir la hoja de ruta estratégica"
+        }
+      ],
+      "metrics": [
+        "Grado de cumplimiento de la hoja de ruta estratégica de TI",
+        "Alineamiento de iniciativas digitales con metas estratégicas del negocio"
+      ]
+    },
+    {
+      "code": "APO03",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar la arquitectura empresarial",
+      "purpose": "Representar los diferentes bloques de construcción que conforman la empresa y sus interrelaciones.",
+      "description": "Establecer una arquitectura común compuesta por procesos de negocio, información, datos, aplicaciones y capas de arquitectura tecnológica para realizar estrategias empresariales y de I&T.",
+      "alignment_goals": ["AG06", "AG08", "AG13"],
+      "practices": [
+        {
+          "code": "APO03.01",
+          "name": "Desarrollar la visión de arquitectura empresarial"
+        },
+        {
+          "code": "APO03.02",
+          "name": "Definir la arquitectura de referencia"
+        },
+        {
+          "code": "APO03.03",
+          "name": "Seleccionar oportunidades y soluciones arquitectónicas"
+        },
+        {
+          "code": "APO03.04",
+          "name": "Definir la implementación de la arquitectura"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de proyectos evaluados contra estándares de arquitectura empresarial",
+        "Reducción de redundancia tecnológica y deuda arquitectónica"
+      ]
+    },
+    {
+      "code": "APO04",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar la innovación",
+      "purpose": "Lograr ventaja competitiva, innovación empresarial, mejor experiencia de cliente y eficacia operativa explotando desarrollos de I&T.",
+      "description": "Mantener conocimiento sobre tendencias tecnológicas, identificar oportunidades de innovación y planificar cómo beneficiarse de ellas en relación con las necesidades del negocio.",
+      "alignment_goals": ["AG06", "AG13"],
+      "practices": [
+        {
+          "code": "APO04.01",
+          "name": "Crear un entorno propicio para la innovación"
+        },
+        {
+          "code": "APO04.02",
+          "name": "Mantener entendimiento del entorno empresarial y tecnológico"
+        },
+        {
+          "code": "APO04.03",
+          "name": "Monitorear y explorar el entorno tecnológico"
+        },
+        {
+          "code": "APO04.04",
+          "name": "Evaluar el potencial de tecnologías emergentes e ideas innovadoras"
+        }
+      ],
+      "metrics": [
+        "Número de pruebas de concepto (PoC) convertidas en soluciones productivas",
+        "Porcentaje de presupuesto asignado a iniciativas de innovación"
+      ]
+    },
+    {
+      "code": "APO05",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar el portafolio",
+      "purpose": "Optimizar el desempeño del portafolio general de programas en respuesta al desempeño y cambios de prioridades.",
+      "description": "Ejecutar la dirección estratégica establecida para las inversiones en línea con la visión de arquitectura empresarial y las características deseadas de los portafolios de inversión y servicios.",
+      "alignment_goals": ["AG03", "AG08", "AG09"],
+      "practices": [
+        {
+          "code": "APO05.01",
+          "name": "Determinar la disponibilidad y fuentes de financiamiento"
+        },
+        {
+          "code": "APO05.02",
+          "name": "Evaluar y seleccionar programas para financiar"
+        },
+        {
+          "code": "APO05.03",
+          "name": "Monitorear, optimizar e informar el desempeño del portafolio de inversiones"
+        },
+        {
+          "code": "APO05.04",
+          "name": "Mantener portafolios de programas, servicios y activos"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de iniciativas con caso de negocio formal y seguimiento de beneficios",
+        "Nivel de ejecución presupuestal del portafolio de TI"
+      ]
+    },
+    {
+      "code": "APO06",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar el presupuesto y los costos",
+      "purpose": "Fomentar la colaboración entre TI y partes interesadas para permitir el uso eficaz y transparente de los recursos relacionados con TI.",
+      "description": "Gestionar las actividades financieras relacionadas con I&T tanto en el negocio como en las funciones de TI, abarcando presupuesto, gestión de costos y beneficios y priorización del gasto.",
+      "alignment_goals": ["AG03", "AG04"],
+      "practices": [
+        {
+          "code": "APO06.01",
+          "name": "Gestionar finanzas y contabilidad de I&T"
+        },
+        {
+          "code": "APO06.02",
+          "name": "Priorizar fondos de acuerdo con metas del negocio"
+        },
+        {
+          "code": "APO06.03",
+          "name": "Crear y mantener presupuestos de I&T"
+        },
+        {
+          "code": "APO06.04",
+          "name": "Modelar y asignar costos de servicios"
+        }
+      ],
+      "metrics": [
+        "Variación entre presupuesto planificado y gasto real de TI (%)",
+        "Porcentaje de servicios de TI con modelo de costeo definido"
+      ]
+    },
+    {
+      "code": "APO07",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar los recursos humanos",
+      "purpose": "Optimizar las capacidades de los recursos humanos para cumplir los objetivos empresariales.",
+      "description": "Proporcionar un enfoque estructurado para asegurar reclutamiento, desarrollo de habilidades, evaluación, retención y sucesión óptima del personal de TI.",
+      "alignment_goals": ["AG12"],
+      "practices": [
+        {
+          "code": "APO07.01",
+          "name": "Adquirir y mantener personal adecuado y apropiado"
+        },
+        {
+          "code": "APO07.02",
+          "name": "Identificar personal clave de TI y planes de sucesión"
+        },
+        {
+          "code": "APO07.03",
+          "name": "Mantener las habilidades y competencias del personal"
+        },
+        {
+          "code": "APO07.04",
+          "name": "Evaluar el desempeño del personal y contratistas"
+        }
+      ],
+      "metrics": [
+        "Tasa de rotación de personal clave de TI",
+        "Porcentaje de cumplimiento del plan anual de capacitación técnica y COBIT/seguridad"
+      ]
+    },
+    {
+      "code": "APO08",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar las relaciones",
+      "purpose": "Habilitar el conocimiento correcto, las habilidades y comportamientos para crear mejores resultados, mayor confianza y uso efectivo de recursos.",
+      "description": "Gestionar la relación entre el negocio y TI de forma formal y transparente asegurando un enfoque común hacia la entrega de resultados exitosos.",
+      "alignment_goals": ["AG05", "AG06", "AG08"],
+      "practices": [
+        {
+          "code": "APO08.01",
+          "name": "Entender las expectativas del negocio"
+        },
+        {
+          "code": "APO08.02",
+          "name": "Alinear estrategia de I&T con expectativas del negocio e identificar oportunidades"
+        },
+        {
+          "code": "APO08.03",
+          "name": "Gestionar la relación de negocio y canales de comunicación"
+        },
+        {
+          "code": "APO08.04",
+          "name": "Coordinar y comunicar mejoras continuas de servicios"
+        }
+      ],
+      "metrics": [
+        "Índice de satisfacción de áreas usuarias con la gestión de TI",
+        "Frecuencia de comités de alineamiento Negocio–TI"
+      ]
+    },
+    {
+      "code": "APO09",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar los acuerdos de servicio",
+      "purpose": "Asegurar que los productos, servicios y niveles de servicio de I&T cumplan las necesidades actuales y futuras de la empresa.",
+      "description": "Alinear los servicios habilitados por I&T y los niveles de servicio con las necesidades y expectativas de la empresa, incluyendo catálogo, definición de SLA, monitoreo y revisión.",
+      "alignment_goals": ["AG05", "AG08"],
+      "practices": [
+        {
+          "code": "APO09.01",
+          "name": "Identificar los servicios de I&T"
+        },
+        {
+          "code": "APO09.02",
+          "name": "Catalogar servicios habilitados por I&T"
+        },
+        {
+          "code": "APO09.03",
+          "name": "Definir y preparar acuerdos de nivel de servicio (SLA)"
+        },
+        {
+          "code": "APO09.04",
+          "name": "Monitorear e informar niveles de servicio"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de servicios críticos cubiertos por SLA formales",
+        "Porcentaje de cumplimiento de acuerdos de nivel de servicio (SLA)"
+      ]
+    },
+    {
+      "code": "APO10",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar los proveedores",
+      "purpose": "Optimizar las capacidades de I&T disponibles para soportar la estrategia de I&T, minimizar riesgos asociados con proveedores y asegurar precios competitivos.",
+      "description": "Gestionar los servicios relacionados con I&T proporcionados por todo tipo de proveedores para cumplir los requisitos empresariales, incluyendo selección, contratos, desempeño y riesgo.",
+      "alignment_goals": ["AG01", "AG02", "AG05"],
+      "practices": [
+        {
+          "code": "APO10.01",
+          "name": "Identificar y evaluar relaciones y contratos con proveedores"
+        },
+        {
+          "code": "APO10.02",
+          "name": "Seleccionar proveedores mediante criterios formales"
+        },
+        {
+          "code": "APO10.03",
+          "name": "Gestionar relaciones, contratos y cláusulas de seguridad"
+        },
+        {
+          "code": "APO10.04",
+          "name": "Gestionar riesgos y desempeño de proveedores críticos"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de proveedores críticos con SLA y cláusulas de seguridad auditadas",
+        "Número de incidentes atribuibles a incumplimientos de terceros"
+      ]
+    },
+    {
+      "code": "APO11",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar la calidad",
+      "purpose": "Asegurar la entrega consistente de soluciones y servicios tecnológicos para satisfacer requisitos de calidad de la empresa y partes interesadas.",
+      "description": "Definir y comunicar requisitos de calidad en todos los procesos, procedimientos y resultados empresariales relacionados, incluyendo controles, monitoreo y mejora continua.",
+      "alignment_goals": ["AG05", "AG09", "AG11"],
+      "practices": [
+        {
+          "code": "APO11.01",
+          "name": "Establecer un sistema de gestión de calidad (SGC)"
+        },
+        {
+          "code": "APO11.02",
+          "name": "Definir y gestionar estándares, prácticas y procedimientos de calidad"
+        },
+        {
+          "code": "APO11.03",
+          "name": "Enfocar la gestión de calidad en clientes y entregables"
+        },
+        {
+          "code": "APO11.04",
+          "name": "Realizar monitoreo, revisión y mejora continua de calidad"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de entregables que pasan controles de calidad al primer intento",
+        "Tasa de defectos detectados en producción"
+      ]
+    },
+    {
+      "code": "APO12",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar el riesgo",
+      "purpose": "Integrar la gestión de los riesgos empresariales relacionados con I&T con la gestión de riesgos empresariales (ERM) global y equilibrar costos y beneficios.",
+      "description": "Identificar, evaluar y reducir continuamente los riesgos relacionados con I&T dentro de los niveles de tolerancia establecidos por la dirección ejecutiva.",
+      "alignment_goals": ["AG01", "AG02", "AG07"],
+      "practices": [
+        {
+          "code": "APO12.01",
+          "name": "Recopilar datos de eventos y escenarios de riesgo"
+        },
+        {
+          "code": "APO12.02",
+          "name": "Analizar riesgos de I&T"
+        },
+        {
+          "code": "APO12.03",
+          "name": "Mantener un perfil de riesgo actualizado"
+        },
+        {
+          "code": "APO12.04",
+          "name": "Articular el riesgo y definir planes de respuesta"
+        },
+        {
+          "code": "APO12.05",
+          "name": "Responder al riesgo y monitorear mitigación"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de activos críticos con análisis de riesgos actualizado",
+        "Porcentaje de planes de mitigación de riesgos ejecutados en plazo"
+      ]
+    },
+    {
+      "code": "APO13",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar la seguridad",
+      "purpose": "Mantener el impacto y ocurrencia de incidentes de seguridad de la información dentro de los niveles de apetito de riesgo de la empresa.",
+      "description": "Definir, operar y monitorear un Sistema de Gestión de Seguridad de la Información (SGSI) alineado con estándares internacionales y requisitos regulatorios.",
+      "alignment_goals": ["AG01", "AG02", "AG07", "AG11"],
+      "practices": [
+        {
+          "code": "APO13.01",
+          "name": "Establecer y mantener un Sistema de Gestión de Seguridad de la Información (SGSI)"
+        },
+        {
+          "code": "APO13.02",
+          "name": "Definir y gestionar un plan de tratamiento de riesgos de seguridad"
+        },
+        {
+          "code": "APO13.03",
+          "name": "Monitorear y revisar la eficacia del SGSI"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de controles críticos de ciberseguridad implementados y probados",
+        "Número de incidentes graves de seguridad con impacto operativo o regulatorio"
+      ]
+    },
+    {
+      "code": "APO14",
+      "domain": "APO",
+      "area": "Gestión",
+      "name": "Gestionar los datos",
+      "purpose": "Asegurar la utilización eficaz de los activos de datos críticos para lograr metas y objetivos empresariales.",
+      "description": "Lograr y mantener la gestión eficaz de los activos de datos empresariales a lo largo de su ciclo de vida, desde la creación hasta el archivo y eliminación segura.",
+      "alignment_goals": ["AG01", "AG04", "AG07", "AG10"],
+      "practices": [
+        {
+          "code": "APO14.01",
+          "name": "Definir y comunicar estrategia y gobierno de datos"
+        },
+        {
+          "code": "APO14.02",
+          "name": "Definir y mantener un glosario de negocio y metadatos"
+        },
+        {
+          "code": "APO14.03",
+          "name": "Establecer procesos e infraestructura de calidad de datos"
+        },
+        {
+          "code": "APO14.04",
+          "name": "Gestionar ciclo de vida, retención y respaldo de datos"
+        }
+      ],
+      "metrics": [
+        "Índice de calidad, integridad y completitud de datos críticos",
+        "Porcentaje de repositorios críticos clasificados y con dueño de datos"
+      ]
+    },
+    {
+      "code": "BAI01",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar los programas",
+      "purpose": "Realizar el valor de negocio deseado y reducir el riesgo de retrasos inesperados, costos y erosión del valor.",
+      "description": "Gestionar todos los programas del portafolio de inversiones en alineamiento con la estrategia empresarial de forma coordinada basada en metodologías estándar.",
+      "alignment_goals": ["AG03", "AG08", "AG09"],
+      "practices": [
+        {
+          "code": "BAI01.01",
+          "name": "Mantener un enfoque estándar para la gestión de programas"
+        },
+        {
+          "code": "BAI01.02",
+          "name": "Iniciar programas y confirmar casos de negocio"
+        },
+        {
+          "code": "BAI01.03",
+          "name": "Gestionar el compromiso de partes interesadas y calidad del programa"
+        },
+        {
+          "code": "BAI01.04",
+          "name": "Monitorear, controlar y cerrar programas"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de programas entregados en plazo y dentro del presupuesto",
+        "Grado de realización de beneficios declarados al cierre"
+      ]
+    },
+    {
+      "code": "BAI02",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar la definición de requisitos",
+      "purpose": "Crear soluciones óptimas factibles que satisfagan las necesidades de la empresa minimizando el riesgo.",
+      "description": "Identificar soluciones y analizar requisitos antes de la adquisición o creación para asegurar que estén alineados con los requisitos estratégicos empresariales.",
+      "alignment_goals": ["AG05", "AG06", "AG08", "AG09"],
+      "practices": [
+        {
+          "code": "BAI02.01",
+          "name": "Definir y mantener requisitos funcionales y técnicos del negocio"
+        },
+        {
+          "code": "BAI02.02",
+          "name": "Realizar estudio de factibilidad y formular soluciones alternativas"
+        },
+        {
+          "code": "BAI02.03",
+          "name": "Gestionar el riesgo de los requisitos"
+        },
+        {
+          "code": "BAI02.04",
+          "name": "Obtener aprobación de requisitos y soluciones"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de cambios de alcance atribuibles a requisitos ambiguos",
+        "Porcentaje de proyectos con requisitos aprobados formalmente antes de construir"
+      ]
+    },
+    {
+      "code": "BAI03",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar la identificación y construcción de soluciones",
+      "purpose": "Asegurar la entrega ágil y escalable de productos y servicios digitales rentables.",
+      "description": "Establecer y mantener productos y servicios identificados en línea con requisitos empresariales cubriendo diseño, desarrollo, aprovisionamiento, pruebas y mantenimiento.",
+      "alignment_goals": ["AG06", "AG08", "AG09"],
+      "practices": [
+        {
+          "code": "BAI03.01",
+          "name": "Diseñar soluciones de alto nivel y arquitectura detallada"
+        },
+        {
+          "code": "BAI03.02",
+          "name": "Desarrollar componentes de solución con estándares de código seguro"
+        },
+        {
+          "code": "BAI03.03",
+          "name": "Realizar aseguramiento de calidad y pruebas integrales"
+        },
+        {
+          "code": "BAI03.04",
+          "name": "Mantener soluciones y gestionar deuda técnica"
+        }
+      ],
+      "metrics": [
+        "Tasa de cobertura de pruebas automatizadas y de seguridad antes de pase",
+        "Densidad de defectos críticos en liberaciones a producción"
+      ]
+    },
+    {
+      "code": "BAI04",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar la disponibilidad y la capacidad",
+      "purpose": "Mantener la disponibilidad de los servicios, gestionar eficientemente los recursos y optimizar el desempeño del sistema.",
+      "description": "Equilibrar necesidades actuales y futuras de disponibilidad, rendimiento y capacidad con la provisión rentable de servicios.",
+      "alignment_goals": ["AG05", "AG08"],
+      "practices": [
+        {
+          "code": "BAI04.01",
+          "name": "Evaluar disponibilidad, rendimiento y capacidad actuales"
+        },
+        {
+          "code": "BAI04.02",
+          "name": "Evaluar impacto en el negocio y planificar capacidad futura"
+        },
+        {
+          "code": "BAI04.03",
+          "name": "Monitorear y revisar disponibilidad y capacidad operativa"
+        },
+        {
+          "code": "BAI04.04",
+          "name": "Investigar y abordar problemas de disponibilidad y rendimiento"
+        }
+      ],
+      "metrics": [
+        "Disponibilidad real de servicios críticos frente al objetivo SLA (%)",
+        "Incidentes ocasionados por saturación de capacidad"
+      ]
+    },
+    {
+      "code": "BAI05",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar el cambio organizacional",
+      "purpose": "Preparar y comprometer a las partes interesadas para el cambio del negocio y reducir el riesgo de fracaso.",
+      "description": "Maximizar la probabilidad de implementar exitosamente el cambio organizacional habilitado por tecnología de forma rápida y con menor riesgo.",
+      "alignment_goals": ["AG06", "AG08", "AG12"],
+      "practices": [
+        {
+          "code": "BAI05.01",
+          "name": "Establecer el deseo de cambio y patrocinio ejecutivo"
+        },
+        {
+          "code": "BAI05.02",
+          "name": "Formar un equipo efectivo de implementación"
+        },
+        {
+          "code": "BAI05.03",
+          "name": "Comunicar la visión deseada y empoderar a los actores"
+        },
+        {
+          "code": "BAI05.04",
+          "name": "Habilitar operación, uso y sostenimiento del cambio"
+        }
+      ],
+      "metrics": [
+        "Tasa de adopción de nuevas soluciones digitales por usuarios internos",
+        "Porcentaje de iniciativas con plan formal de gestión del cambio"
+      ]
+    },
+    {
+      "code": "BAI06",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar los cambios de TI",
+      "purpose": "Permitir la entrega rápida y confiable de cambios al negocio mitigando el riesgo de impactar negativamente la estabilidad o integridad.",
+      "description": "Gestionar todos los cambios de forma controlada, incluidos cambios estándar y de emergencia, relacionados con procesos de negocio, aplicaciones e infraestructura.",
+      "alignment_goals": ["AG02", "AG05", "AG06", "AG07"],
+      "practices": [
+        {
+          "code": "BAI06.01",
+          "name": "Evaluar, priorizar y autorizar solicitudes de cambio (CAB)"
+        },
+        {
+          "code": "BAI06.02",
+          "name": "Gestionar cambios de emergencia con aprobación y revisión posterior"
+        },
+        {
+          "code": "BAI06.03",
+          "name": "Rastrear e informar el estado de cambios e historial de pases"
+        },
+        {
+          "code": "BAI06.04",
+          "name": "Cerrar y documentar cambios con verificación de reversión (rollback)"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de cambios fallidos o que requieren reversión (rollback)",
+        "Porcentaje de cambios de emergencia respecto al total de cambios",
+        "Porcentaje de cambios implementados sin autorización previa (cambios no autorizados)"
+      ]
+    },
+    {
+      "code": "BAI07",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar la aceptación y transición del cambio de TI",
+      "purpose": "Implementar soluciones de forma segura y en línea con las expectativas y resultados acordados.",
+      "description": "Aceptar formalmente y hacer operativas las soluciones nuevas o modificadas, incluyendo planificación de implementación, pruebas de aceptación de usuario (UAT), conversión de datos y soporte post-implementación.",
+      "alignment_goals": ["AG05", "AG06", "AG09"],
+      "practices": [
+        {
+          "code": "BAI07.01",
+          "name": "Establecer un plan de implementación y migración"
+        },
+        {
+          "code": "BAI07.02",
+          "name": "Planificar conversión de procesos de negocio, sistemas y datos"
+        },
+        {
+          "code": "BAI07.03",
+          "name": "Ejecutar pruebas de aceptación (UAT) y validación de seguridad"
+        },
+        {
+          "code": "BAI07.04",
+          "name": "Promover a producción y realizar revisión post-implementación"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de liberaciones con acta formal de aceptación UAT",
+        "Incidentes registrados durante los primeros 15 días post-implementación"
+      ]
+    },
+    {
+      "code": "BAI08",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar el conocimiento",
+      "purpose": "Proporcionar el conocimiento e información de gestión necesarios para apoyar a todo el personal en gobernanza y gestión de I&T.",
+      "description": "Mantener disponibilidad de conocimiento relevante, actual, validado y confiable para soportar actividades de procesos y facilitar la toma de decisiones.",
+      "alignment_goals": ["AG10", "AG12", "AG13"],
+      "practices": [
+        {
+          "code": "BAI08.01",
+          "name": "Identificar y clasificar fuentes de conocimiento de TI"
+        },
+        {
+          "code": "BAI08.02",
+          "name": "Organizar y contextualizar conocimiento en repositorios accesibles"
+        },
+        {
+          "code": "BAI08.03",
+          "name": "Usar, compartir y actualizar la base de conocimiento"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de incidentes resueltos consultando la base de conocimiento",
+        "Grado de actualización de manuales operativos y técnicos críticos"
+      ]
+    },
+    {
+      "code": "BAI09",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar los activos",
+      "purpose": "Contabilizar todos los activos de I&T y optimizar el valor proporcionado por su uso.",
+      "description": "Gestionar los activos de I&T a lo largo de su ciclo de vida para asegurar que su uso entregue valor a un costo óptimo, permanezcan operativos y cumplan licenciamiento.",
+      "alignment_goals": ["AG02", "AG04", "AG11"],
+      "practices": [
+        {
+          "code": "BAI09.01",
+          "name": "Identificar y registrar activos actuales de hardware y software"
+        },
+        {
+          "code": "BAI09.02",
+          "name": "Gestionar activos críticos y su ciclo de vida"
+        },
+        {
+          "code": "BAI09.03",
+          "name": "Optimizar costos y gestionar cumplimiento de licencias"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de exactitud del inventario de activos de TI",
+        "Porcentaje de cumplimiento de licenciamiento de software"
+      ]
+    },
+    {
+      "code": "BAI10",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar la configuración",
+      "purpose": "Proporcionar información suficiente sobre activos de servicio para gestionar el servicio de forma efectiva y evaluar el impacto de los cambios.",
+      "description": "Definir y mantener descripciones y relaciones entre recursos y capacidades clave requeridos para entregar servicios habilitados por I&T (CMDB y líneas base).",
+      "alignment_goals": ["AG02", "AG05", "AG07"],
+      "practices": [
+        {
+          "code": "BAI10.01",
+          "name": "Establecer y mantener un modelo de configuración"
+        },
+        {
+          "code": "BAI10.02",
+          "name": "Establecer y mantener un repositorio y línea base de configuración (CMDB)"
+        },
+        {
+          "code": "BAI10.03",
+          "name": "Mantener y controlar elementos de configuración (CI)"
+        },
+        {
+          "code": "BAI10.04",
+          "name": "Verificar y revisar la integridad del repositorio de configuración"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de servicios críticos mapeados en la CMDB con dependencias",
+        "Discrepancias detectadas en auditorías de líneas base de configuración"
+      ]
+    },
+    {
+      "code": "BAI11",
+      "domain": "BAI",
+      "area": "Gestión",
+      "name": "Gestionar los proyectos",
+      "purpose": "Lograr los resultados definidos del proyecto y reducir el riesgo de retrasos inesperados, costos y erosión de valor.",
+      "description": "Gestionar todos los proyectos iniciados dentro de la empresa en alineamiento con la estrategia y de manera coordinada, utilizando enfoque estándar de gestión de proyectos.",
+      "alignment_goals": ["AG06", "AG09"],
+      "practices": [
+        {
+          "code": "BAI11.01",
+          "name": "Mantener un enfoque estándar para la gestión de proyectos"
+        },
+        {
+          "code": "BAI11.02",
+          "name": "Iniciar, planificar y controlar alcance, cronograma y presupuesto"
+        },
+        {
+          "code": "BAI11.03",
+          "name": "Gestionar calidad, riesgos y cierre formal del proyecto"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de proyectos completados dentro de tiempo, costo y alcance",
+        "Porcentaje de proyectos con gestión formal de riesgos y lecciones aprendidas"
+      ]
+    },
+    {
+      "code": "DSS01",
+      "domain": "DSS",
+      "area": "Gestión",
+      "name": "Gestionar las operaciones",
+      "purpose": "Entregar resultados de productos y servicios operativos de I&T según lo planificado.",
+      "description": "Coordinar y ejecutar actividades y procedimientos operativos requeridos para entregar servicios internos y tercerizados de I&T, incluyendo monitoreo de infraestructura y programación de tareas.",
+      "alignment_goals": ["AG05", "AG07", "AG08"],
+      "practices": [
+        {
+          "code": "DSS01.01",
+          "name": "Ejecutar procedimientos operativos estandarizados"
+        },
+        {
+          "code": "DSS01.02",
+          "name": "Gestionar servicios de TI tercerizados y nubes"
+        },
+        {
+          "code": "DSS01.03",
+          "name": "Monitorear infraestructura de I&T y eventos operativos"
+        },
+        {
+          "code": "DSS01.04",
+          "name": "Gestionar el entorno físico y centros de datos"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de procesos batch y tareas críticas completados sin fallos",
+        "Tiempo medio de detección (MTTD) de anomalías en infraestructura"
+      ]
+    },
+    {
+      "code": "DSS02",
+      "domain": "DSS",
+      "area": "Gestión",
+      "name": "Gestionar las solicitudes de servicio y los incidentes",
+      "purpose": "Lograr mayor productividad y minimizar interrupciones mediante la resolución rápida de consultas e incidentes de usuarios.",
+      "description": "Proporcionar respuesta oportuna y efectiva a solicitudes de usuarios y resolución de todo tipo de incidentes, restaurando el servicio normal y registrando el ciclo completo.",
+      "alignment_goals": ["AG05", "AG07"],
+      "practices": [
+        {
+          "code": "DSS02.01",
+          "name": "Definir esquemas de clasificación de incidentes y solicitudes"
+        },
+        {
+          "code": "DSS02.02",
+          "name": "Registrar, clasificar y priorizar solicitudes e incidentes"
+        },
+        {
+          "code": "DSS02.03",
+          "name": "Investigar, diagnosticar y escalar incidentes"
+        },
+        {
+          "code": "DSS02.04",
+          "name": "Resolver, recuperar y cerrar incidentes con validación del usuario"
+        }
+      ],
+      "metrics": [
+        "Tiempo medio de resolución de incidentes críticos (MTTR)",
+        "Porcentaje de incidentes resueltos dentro del SLA comprometido"
+      ]
+    },
+    {
+      "code": "DSS03",
+      "domain": "DSS",
+      "area": "Gestión",
+      "name": "Gestionar los problemas",
+      "purpose": "Aumentar la disponibilidad, mejorar niveles de servicio, reducir costos y mejorar la satisfacción reduciendo el número de problemas operativos.",
+      "description": "Identificar y clasificar problemas y sus causas raíz y proporcionar resoluciones oportunas para evitar incidentes recurrentes, así como recomendaciones de mejora.",
+      "alignment_goals": ["AG05", "AG08"],
+      "practices": [
+        {
+          "code": "DSS03.01",
+          "name": "Identificar y clasificar problemas recurrentes"
+        },
+        {
+          "code": "DSS03.02",
+          "name": "Investigar y diagnosticar causas raíz (RCA)"
+        },
+        {
+          "code": "DSS03.03",
+          "name": "Documentar errores conocidos y soluciones temporales"
+        },
+        {
+          "code": "DSS03.04",
+          "name": "Resolver, cerrar problemas y ejecutar gestión proactiva"
+        }
+      ],
+      "metrics": [
+        "Reducción porcentual de incidentes recurrentes",
+        "Porcentaje de incidentes mayores con análisis de causa raíz (RCA) cerrado"
+      ]
+    },
+    {
+      "code": "DSS04",
+      "domain": "DSS",
+      "area": "Gestión",
+      "name": "Gestionar la continuidad",
+      "purpose": "Continuar las operaciones críticas del negocio y mantener la disponibilidad de los recursos y la información a un nivel aceptable ante interrupciones significativas.",
+      "description": "Establecer y mantener un plan que permita al negocio y a TI responder a incidentes e interrupciones graves para continuar operaciones críticas dentro de RTO y RPO definidos.",
+      "alignment_goals": ["AG01", "AG02", "AG05", "AG07"],
+      "practices": [
+        {
+          "code": "DSS04.01",
+          "name": "Definir política, objetivos y alcance de continuidad del negocio (BIA)"
+        },
+        {
+          "code": "DSS04.02",
+          "name": "Mantener estrategias de resiliencia y recuperación ante desastres (DRP)"
+        },
+        {
+          "code": "DSS04.03",
+          "name": "Desarrollar e implementar planes de respuesta y continuidad de TI"
+        },
+        {
+          "code": "DSS04.04",
+          "name": "Ejecutar pruebas, simulacros y ejercicios periódicos de continuidad"
+        },
+        {
+          "code": "DSS04.05",
+          "name": "Gestionar respaldos (backups) y pruebas de restauración verificadas"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de sistemas críticos con RTO/RPO validados en pruebas anuales",
+        "Tasa de éxito en pruebas periódicas de restauración de respaldos",
+        "Frecuencia de ejecución de simulacros de contingencia tecnológica"
+      ]
+    },
+    {
+      "code": "DSS05",
+      "domain": "DSS",
+      "area": "Gestión",
+      "name": "Gestionar los servicios de seguridad",
+      "purpose": "Minimizar el impacto en el negocio de las vulnerabilidades e incidentes operativos de seguridad de la información.",
+      "description": "Proteger la información empresarial para mantener un nivel aceptable de riesgo mediante controles operativos de red, endpoints, identidad y acceso, cifrado y monitoreo SOC.",
+      "alignment_goals": ["AG01", "AG02", "AG07", "AG11"],
+      "practices": [
+        {
+          "code": "DSS05.01",
+          "name": "Proteger contra malware y amenazas en endpoints"
+        },
+        {
+          "code": "DSS05.02",
+          "name": "Gestionar la seguridad de red, conectividad y segmentación"
+        },
+        {
+          "code": "DSS05.03",
+          "name": "Gestionar identidad de usuarios, privilegios y acceso lógico (IAM/MFA)"
+        },
+        {
+          "code": "DSS05.04",
+          "name": "Monitorear eventos de seguridad, vulnerabilidades y respuesta (SOC/SIEM)"
+        },
+        {
+          "code": "DSS05.05",
+          "name": "Proteger información sensible mediante cifrado y control de fuga (DLP)"
+        }
+      ],
+      "metrics": [
+        "Tiempo medio de remediación de vulnerabilidades críticas",
+        "Porcentaje de accesos privilegiados protegidos con MFA y revisión trimestral",
+        "Cobertura de monitoreo SIEM/SOC sobre activos críticos (%)"
+      ]
+    },
+    {
+      "code": "DSS06",
+      "domain": "DSS",
+      "area": "Gestión",
+      "name": "Gestionar los controles de procesos de negocio",
+      "purpose": "Mantener la integridad de la información y la seguridad de los activos de información manejados dentro de los procesos de negocio.",
+      "description": "Definir y mantener controles apropiados de procesos de negocio para asegurar que la información procesada satisfaga requisitos relevantes de control de información.",
+      "alignment_goals": ["AG01", "AG04", "AG07", "AG11"],
+      "practices": [
+        {
+          "code": "DSS06.01",
+          "name": "Alinear actividades de control integradas en procesos de negocio con objetivos"
+        },
+        {
+          "code": "DSS06.02",
+          "name": "Controlar el procesamiento de información y segregación de funciones (SoD)"
+        },
+        {
+          "code": "DSS06.03",
+          "name": "Gestionar roles, responsabilidades y privilegios de acceso de negocio"
+        },
+        {
+          "code": "DSS06.04",
+          "name": "Asegurar trazabilidad y rendición de cuentas de transacciones"
+        }
+      ],
+      "metrics": [
+        "Número de conflictos críticos de segregación de funciones (SoD) sin mitigar",
+        "Porcentaje de procesos financieros con controles automatizados y pistas de auditoría"
+      ]
+    },
+    {
+      "code": "MEA01",
+      "domain": "MEA",
+      "area": "Gestión",
+      "name": "Gestionar el monitoreo del desempeño y la conformidad",
+      "purpose": "Proporcionar transparencia sobre el desempeño y la conformidad e impulsar el logro de metas.",
+      "description": "Recopilar, validar y evaluar metas y métricas de negocio, TI y procesos; monitorear que los procesos operen contra metas acordadas y proporcionar informes oportunos.",
+      "alignment_goals": ["AG03", "AG05", "AG10", "AG11"],
+      "practices": [
+        {
+          "code": "MEA01.01",
+          "name": "Establecer enfoque y objetivos de monitoreo"
+        },
+        {
+          "code": "MEA01.02",
+          "name": "Establecer metas de desempeño y conformidad (KPI/KGI/KRI)"
+        },
+        {
+          "code": "MEA01.03",
+          "name": "Recopilar, procesar y analizar datos de desempeño"
+        },
+        {
+          "code": "MEA01.04",
+          "name": "Informar desempeño y asegurar implementación de acciones correctivas"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de procesos críticos con tableros de KPI/KRI actualizados mensualmente",
+        "Porcentaje de desviaciones con plan de acción correctiva asignado"
+      ]
+    },
+    {
+      "code": "MEA02",
+      "domain": "MEA",
+      "area": "Gestión",
+      "name": "Gestionar el sistema de control interno",
+      "purpose": "Obtener transparencia para las partes interesadas clave sobre la adecuación del sistema de controles internos proporcionando confianza en las operaciones.",
+      "description": "Monitorear y evaluar continuamente el entorno de control, incluyendo autoevaluaciones y revisiones independientes de control interno sobre I&T.",
+      "alignment_goals": ["AG02", "AG04", "AG11"],
+      "practices": [
+        {
+          "code": "MEA02.01",
+          "name": "Monitorear controles internos de I&T"
+        },
+        {
+          "code": "MEA02.02",
+          "name": "Revisar eficacia de los controles de procesos de negocio"
+        },
+        {
+          "code": "MEA02.03",
+          "name": "Ejecutar autoevaluaciones de control"
+        },
+        {
+          "code": "MEA02.04",
+          "name": "Identificar, informar y remediar deficiencias de control"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de controles internos evaluados como efectivos",
+        "Tiempo promedio de cierre de observaciones de control interno"
+      ]
+    },
+    {
+      "code": "MEA03",
+      "domain": "MEA",
+      "area": "Gestión",
+      "name": "Gestionar el cumplimiento con requisitos externos",
+      "purpose": "Asegurar que la empresa cumpla con todos los requisitos externos aplicables (leyes, regulaciones y compromisos contractuales).",
+      "description": "Evaluar que los procesos de I&T y los procesos de negocio habilitados cumplan con leyes, regulaciones (ej. SBS, protección de datos personales) y contratos.",
+      "alignment_goals": ["AG01", "AG02", "AG11"],
+      "practices": [
+        {
+          "code": "MEA03.01",
+          "name": "Identificar requisitos de cumplimiento externo y regulatorio"
+        },
+        {
+          "code": "MEA03.02",
+          "name": "Optimizar la respuesta a requisitos externos en políticas y controles"
+        },
+        {
+          "code": "MEA03.03",
+          "name": "Confirmar cumplimiento externo y obtener aseguramiento"
+        }
+      ],
+      "metrics": [
+        "Número de sanciones o hallazgos regulatorios graves en TI",
+        "Porcentaje de requisitos regulatorios mapeados a controles verificables"
+      ]
+    },
+    {
+      "code": "MEA04",
+      "domain": "MEA",
+      "area": "Gestión",
+      "name": "Gestionar el aseguramiento",
+      "purpose": "Permitir que la organización diseñe y desarrolle iniciativas eficientes y efectivas de aseguramiento proporcionando orientación sobre planificación y ejecución.",
+      "description": "Planificar, definir alcance y ejecutar iniciativas de aseguramiento y auditoría de TI independientes para brindar confianza sobre el gobierno, riesgo y control.",
+      "alignment_goals": ["AG01", "AG02", "AG10", "AG11"],
+      "practices": [
+        {
+          "code": "MEA04.01",
+          "name": "Asegurar la independencia y competencias de la función de aseguramiento"
+        },
+        {
+          "code": "MEA04.02",
+          "name": "Planificar iniciativas de auditoría y aseguramiento basadas en riesgo"
+        },
+        {
+          "code": "MEA04.03",
+          "name": "Ejecutar evaluación de aseguramiento y emitir dictámenes"
+        },
+        {
+          "code": "MEA04.04",
+          "name": "Dar seguimiento al cierre de recomendaciones de auditoría"
+        }
+      ],
+      "metrics": [
+        "Porcentaje de cumplimiento del plan anual de auditoría de TI",
+        "Tasa de cierre oportuno de observaciones de auditoría interna y externa"
+      ]
+    }
+  ],
+  "design_factors_schema": [
+    {
+      "code": "DF1",
+      "name": "Estrategia Empresarial",
+      "description": "Arquetipos estratégicos prioritarios de la organización (escala 1 a 5).",
+      "type": "ratings",
+      "items": [
+        {
+          "key": "growth",
+          "label": "Crecimiento / Adquisición"
+        },
+        {
+          "key": "innovation",
+          "label": "Innovación / Diferenciación"
+        },
+        {
+          "key": "cost_leadership",
+          "label": "Liderazgo en Costos"
+        },
+        {
+          "key": "client_service",
+          "label": "Servicio al Cliente / Estabilidad"
+        }
+      ],
+      "defaults": {
+        "growth": 3,
+        "innovation": 3,
+        "cost_leadership": 3,
+        "client_service": 4
+      }
+    },
+    {
+      "code": "DF2",
+      "name": "Metas Empresariales",
+      "description": "Importancia de las 13 Metas Empresariales de COBIT 2019 (alimenta la Cascada de Metas).",
+      "type": "goals_link",
+      "items": [
+        {
+          "key": "EG01",
+          "label": "EG01 · Portafolio de productos y servicios competitivos"
+        },
+        {
+          "key": "EG02",
+          "label": "EG02 · Riesgos de negocio gestionados"
+        },
+        {
+          "key": "EG03",
+          "label": "EG03 · Cumplimiento con leyes y regulaciones externas"
+        },
+        {
+          "key": "EG04",
+          "label": "EG04 · Calidad de la información financiera"
+        },
+        {
+          "key": "EG05",
+          "label": "EG05 · Cultura de servicio orientada al cliente"
+        },
+        {
+          "key": "EG06",
+          "label": "EG06 · Continuidad y disponibilidad del servicio de negocio"
+        },
+        {
+          "key": "EG07",
+          "label": "EG07 · Calidad de la información de gestión"
+        },
+        {
+          "key": "EG08",
+          "label": "EG08 · Optimización de la funcionalidad de procesos internos"
+        },
+        {
+          "key": "EG09",
+          "label": "EG09 · Optimización de los costos de procesos de negocio"
+        },
+        {
+          "key": "EG10",
+          "label": "EG10 · Habilidades, motivación y productividad del personal"
+        },
+        {
+          "key": "EG11",
+          "label": "EG11 · Cumplimiento con políticas internas"
+        },
+        {
+          "key": "EG12",
+          "label": "EG12 · Programas de transformación digital gestionados"
+        },
+        {
+          "key": "EG13",
+          "label": "EG13 · Innovación en productos y negocios"
+        }
+      ],
+      "defaults": {
+        "EG01": 3,
+        "EG02": 3,
+        "EG03": 3,
+        "EG04": 3,
+        "EG05": 3,
+        "EG06": 3,
+        "EG07": 3,
+        "EG08": 3,
+        "EG09": 3,
+        "EG10": 3,
+        "EG11": 3,
+        "EG12": 3,
+        "EG13": 3
+      }
+    },
+    {
+      "code": "DF3",
+      "name": "Perfil de Riesgo de I&T",
+      "description": "Exposición en categorías críticas de riesgo tecnológico (1 = muy bajo, 5 = crítico).",
+      "type": "ratings",
+      "items": [
+        {
+          "key": "security_cyber",
+          "label": "Ciberataques, fuga de datos e incidentes de seguridad"
+        },
+        {
+          "key": "service_disruption",
+          "label": "Interrupción de infraestructura y continuidad operativa"
+        },
+        {
+          "key": "change_failure",
+          "label": "Fallas en cambios de software, pases y proyectos"
+        },
+        {
+          "key": "regulatory_noncompliance",
+          "label": "Incumplimiento regulatorio y sanciones"
+        },
+        {
+          "key": "third_party",
+          "label": "Dependencia y fallas de terceros / proveedores"
+        }
+      ],
+      "defaults": {
+        "security_cyber": 4,
+        "service_disruption": 4,
+        "change_failure": 3,
+        "regulatory_noncompliance": 3,
+        "third_party": 3
+      }
+    },
+    {
+      "code": "DF4",
+      "name": "Problemas Relacionados con I&T",
+      "description": "Severidad de problemas actuales percibidos en TI (1 = sin problema, 3 = severo).",
+      "type": "severity",
+      "items": [
+        {
+          "key": "shadow_it",
+          "label": "Falta de alineamiento entre TI y negocio"
+        },
+        {
+          "key": "security_incidents",
+          "label": "Incidentes de seguridad o vulnerabilidades recurrentes"
+        },
+        {
+          "key": "failed_changes",
+          "label": "Cambios fallidos o inestabilidad tras despliegues"
+        },
+        {
+          "key": "service_outages",
+          "label": "Caídas de servicio o tiempos de recuperación altos"
+        },
+        {
+          "key": "audit_findings",
+          "label": "Observaciones recurrentes de auditoría o regulador"
+        }
+      ],
+      "defaults": {
+        "shadow_it": 2,
+        "security_incidents": 2,
+        "failed_changes": 2,
+        "service_outages": 2,
+        "audit_findings": 2
+      }
+    },
+    {
+      "code": "DF5",
+      "name": "Panorama de Amenazas",
+      "description": "Nivel de amenazas geopolíticas, del sector o cibernéticas al que opera la empresa.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "normal",
+          "label": "Normal (amenazas estándar de industria)"
+        },
+        {
+          "value": "high",
+          "label": "Alto (sector regulado, blanco frecuente de ciberataques)"
+        }
+      ],
+      "default": "normal"
+    },
+    {
+      "code": "DF6",
+      "name": "Requisitos de Cumplimiento",
+      "description": "Grado de exigencia regulatoria, legal y normativa aplicable a TI.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "low",
+          "label": "Bajo (requisitos mínimos generales)"
+        },
+        {
+          "value": "normal",
+          "label": "Normal (leyes estándar de datos y comercio)"
+        },
+        {
+          "value": "high",
+          "label": "Alto (regulación estricta: SBS, banca, salud, gobierno)"
+        }
+      ],
+      "default": "normal"
+    },
+    {
+      "code": "DF7",
+      "name": "Rol de TI en la Organización",
+      "description": "Importancia estratégica de la tecnología para el funcionamiento y diferenciación.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "support",
+          "label": "Soporte (TI no es crítica para operación ni innovación)"
+        },
+        {
+          "value": "factory",
+          "label": "Fábrica (crítica para operación actual, baja innovación)"
+        },
+        {
+          "value": "turnaround",
+          "label": "Cambio / Transformación (clave para innovación futura)"
+        },
+        {
+          "value": "strategic",
+          "label": "Estratégico (crítica tanto para operación como para innovación)"
+        }
+      ],
+      "default": "strategic"
+    },
+    {
+      "code": "DF8",
+      "name": "Modelo de Abastecimiento de TI",
+      "description": "Cómo la empresa adquiere y opera sus servicios tecnológicos.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "insourced",
+          "label": "Interno (equipo y operación propios)"
+        },
+        {
+          "value": "hybrid",
+          "label": "Híbrido (combinación interno + proveedores y nube)"
+        },
+        {
+          "value": "outsourced",
+          "label": "Tercerizado / Nube intensiva"
+        }
+      ],
+      "default": "hybrid"
+    },
+    {
+      "code": "DF9",
+      "name": "Métodos de Implementación de TI",
+      "description": "Enfoque predominante de desarrollo y despliegue de soluciones.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "traditional",
+          "label": "Tradicional / Cascada"
+        },
+        {
+          "value": "hybrid",
+          "label": "Híbrido (Tradicional + Ágil)"
+        },
+        {
+          "value": "agile_devops",
+          "label": "Ágil / DevOps continuo"
+        }
+      ],
+      "default": "hybrid"
+    },
+    {
+      "code": "DF10",
+      "name": "Estrategia de Adopción Tecnológica",
+      "description": "Velocidad con la que la organización adopta nuevas tecnologías.",
+      "type": "choice",
+      "options": [
+        {
+          "value": "slow_adopter",
+          "label": "Adoptador tardío (tecnologías maduras y probadas)"
+        },
+        {
+          "value": "follower",
+          "label": "Seguidor (adopta tras validación en el mercado)"
+        },
+        {
+          "value": "first_mover",
+          "label": "Pionero (adopción temprana para diferenciación)"
+        }
+      ],
+      "default": "follower"
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Gobierno de I&T Empresarial (EGIT)",
+      "category": "Fundamentos",
+      "definition": "Disciplina liderada por el directorio que asegura que las necesidades de las partes interesadas se evalúen para definir metas equilibradas, se marque la dirección mediante priorización y toma de decisiones, y se monitoree el desempeño y cumplimiento."
+    },
+    {
+      "term": "Gestión de I&T",
+      "category": "Fundamentos",
+      "definition": "Planifica, construye, ejecuta y monitorea las actividades en alineamiento con la dirección establecida por el órgano de gobierno para alcanzar los objetivos empresariales."
+    },
+    {
+      "term": "Cascada de Metas",
+      "category": "Mecanismo clave",
+      "definition": "Mecanismo de COBIT 2019 que traduce las necesidades de las partes interesadas en Metas Empresariales (13), estas en Metas de Alineamiento (13) y finalmente en los 40 Objetivos de Gobierno y Gestión."
+    },
+    {
+      "term": "Factores de Diseño (DF1–DF10)",
+      "category": "Personalización",
+      "definition": "Variables contextuales que influyen en el diseño del sistema de gobierno de una organización (estrategia, perfil de riesgo, amenazas, cumplimiento, rol de TI, abastecimiento, etc.) para priorizar los objetivos COBIT."
+    },
+    {
+      "term": "Objetivos de Gobierno y Gestión (40)",
+      "category": "Modelo Core",
+      "definition": "Los 40 objetivos centrales del Modelo Core de COBIT 2019 agrupados en 5 dominios: EDM (5), APO (14), BAI (11), DSS (6) y MEA (4)."
+    },
+    {
+      "term": "Componentes del Sistema de Gobierno",
+      "category": "Modelo Core",
+      "definition": "Siete factores que contribuyen al buen funcionamiento del sistema de gobierno: Procesos, Estructuras organizativas, Flujos e ítems de información, Personas/habilidades/competencias, Principios/políticas/marcos, Cultura/ética/comportamiento, y Servicios/infraestructura/aplicaciones."
+    },
+    {
+      "term": "Nivel de Capacidad (0 a 5)",
+      "category": "Evaluación",
+      "definition": "Medida basada en CMMI que indica qué tan bien implementado y ejecutado está un proceso o actividad dentro de un objetivo COBIT, desde Nivel 0 (Incompleto) hasta Nivel 5 (Optimizado)."
+    },
+    {
+      "term": "Nivel de Madurez",
+      "category": "Evaluación",
+      "definition": "Medida de desempeño a nivel de área de enfoque o dominio que se alcanza cuando todos los objetivos contenidos logran el nivel de capacidad correspondiente."
+    },
+    {
+      "term": "Escala de Calificación N / P / L / F",
+      "category": "Evaluación",
+      "definition": "Escala estandarizada para evaluar el logro de prácticas: N (No logrado, 0–15%), P (Parcialmente logrado, 15–50%), L (Ampliamente logrado, 50–85%) y F (Totalmente logrado, 85–100%)."
+    },
+    {
+      "term": "Brecha de Capacidad (Gap)",
+      "category": "Diagnóstico",
+      "definition": "Diferencia numérica entre la Capacidad Objetivo definida según el contexto organizacional y la Capacidad Actual verificada con evidencias. Una brecha positiva origina un hallazgo y acciones en el Plan de Mejora."
+    },
+    {
+      "term": "Evidencia de Auditoría",
+      "category": "Aseguramiento",
+      "definition": "Registro documental, política aprobada, bitácora de sistema, acta o entrevista verificable que sustenta objetivamente la calificación asignada a una práctica u objetivo COBIT."
+    },
+    {
+      "term": "Apetito y Tolerancia al Riesgo",
+      "category": "Riesgo",
+      "definition": "El apetito define la cantidad de riesgo que la organización está dispuesta a aceptar en busca de valor; la tolerancia define las desviaciones aceptables respecto a dicho nivel."
+    }
+  ],
+  "guides": [
+    {
+      "id": "guia-cascada",
+      "title": "1. Cómo aplicar la Cascada de Metas COBIT 2019",
+      "summary": "Conecta la estrategia del directorio con objetivos concretos de TI.",
+      "steps": [
+        "Identifica las necesidades de las partes interesadas (directorio, clientes, reguladores).",
+        "Pondera las 13 Metas Empresariales (EG01–EG13) según el plan estratégico vigente.",
+        "Deriva automáticamente las 13 Metas de Alineamiento (AG01–AG13) de mayor peso.",
+        "Identifica qué objetivos de EDM, APO, BAI, DSS y MEA soportan dichas metas."
+      ]
+    },
+    {
+      "id": "guia-factores",
+      "title": "2. Diseño del Sistema de Gobierno con Factores de Diseño (DF1–DF10)",
+      "summary": "Personaliza COBIT 2019 al tamaño, regulación y riesgo de tu empresa.",
+      "steps": [
+        "Completa el perfil organizacional y los 10 Factores de Diseño en el módulo de Caracterización.",
+        "Analiza la puntuación relativa resultante para los 40 objetivos.",
+        "Establece el Nivel de Capacidad Objetivo (usualmente 3 o 4 en objetivos críticos regulatorios).",
+        "Selecciona los objetivos priorizados que entrarán en el alcance de la evaluación."
+      ]
+    },
+    {
+      "id": "guia-evaluacion",
+      "title": "3. Ejecución de Evaluación por Niveles de Capacidad y Evidencias",
+      "summary": "Evalúa con rigor auditable usando la escala N/P/L/F y documentación verificable.",
+      "steps": [
+        "Para cada objetivo en alcance, revisa sus prácticas clave de gobierno o gestión.",
+        "Asigna el grado de cumplimiento (N, P, L o F) y el nivel de capacidad alcanzado (0–5).",
+        "Adjunta o referencia evidencias verificables (políticas, actas CAB, reportes DRP, logs SIEM).",
+        "Revisa la brecha calculada (Capacidad Actual vs. Capacidad Objetivo) por dominio y objetivo."
+      ]
+    },
+    {
+      "id": "guia-mejora",
+      "title": "4. De los Hallazgos al Plan de Mejora y Reporte Ejecutivo",
+      "summary": "Convierte las brechas en una hoja de ruta accionable para la alta dirección.",
+      "steps": [
+        "Genera hallazgos priorizados a partir de los objetivos con mayor brecha negativa.",
+        "Define acciones concretas con responsable, plazo objetivo, prioridad y avance.",
+        "Presenta el Radar de Madurez por Dominio y el comparativo de brechas en el módulo Reportes.",
+        "Exporta el Informe Ejecutivo en Word (.docx) o PDF (.pdf) para el Comité de TI o auditoría."
+      ]
+    }
+  ],
+  "demo": {
+    "username": "demo_financiera",
+    "design_factors": {
+      "DF1": {
+        "growth": 4,
+        "innovation": 4,
+        "cost_leadership": 3,
+        "client_service": 5
+      },
+      "DF2": {
+        "EG01": 4,
+        "EG02": 5,
+        "EG03": 5,
+        "EG04": 4,
+        "EG05": 5,
+        "EG06": 5,
+        "EG07": 4,
+        "EG08": 4,
+        "EG09": 3,
+        "EG10": 3,
+        "EG11": 4,
+        "EG12": 5,
+        "EG13": 4
+      },
+      "DF3": {
+        "security_cyber": 5,
+        "service_disruption": 5,
+        "change_failure": 4,
+        "regulatory_noncompliance": 5,
+        "third_party": 4
+      },
+      "DF4": {
+        "shadow_it": 2,
+        "security_incidents": 3,
+        "failed_changes": 3,
+        "service_outages": 3,
+        "audit_findings": 3
+      },
+      "DF5": "high",
+      "DF6": "high",
+      "DF7": "strategic",
+      "DF8": "hybrid",
+      "DF9": "hybrid",
+      "DF10": "follower"
+    },
+    "scores": {
+      "EDM01": {
+        "target": 4,
+        "ratings": {
+          "EDM01.01": ["L", 3],
+          "EDM01.02": ["L", 3],
+          "EDM01.03": ["P", 3]
+        },
+        "notes": "Existe Comité de Gobierno de TI con actas trimestrales; falta seguimiento formal a KPIs estratégicos."
+      },
+      "EDM03": {
+        "target": 4,
+        "ratings": {
+          "EDM03.01": ["L", 3],
+          "EDM03.02": ["L", 3],
+          "EDM03.03": ["P", 3]
+        },
+        "notes": "El Directorio aprueba el apetito de riesgo global, pero los umbrales de riesgo cibernético requieren actualización anual."
+      },
+      "APO01": {
+        "target": 4,
+        "ratings": {
+          "APO01.01": ["L", 3],
+          "APO01.02": ["L", 3],
+          "APO01.03": ["L", 3],
+          "APO01.04": ["L", 3],
+          "APO01.05": ["P", 3]
+        },
+        "notes": "Políticas de TI alineadas al marco regulatorio SBS; matriz RACI parcial para nuevos equipos de Banca Digital."
+      },
+      "APO02": {
+        "target": 3,
+        "ratings": {
+          "APO02.01": ["F", 3],
+          "APO02.02": ["L", 3],
+          "APO02.03": ["L", 3],
+          "APO02.04": ["L", 3]
+        },
+        "notes": "Plan Estratégico de TI 2025-2027 aprobado y alineado a la expansión de billetera y banca móvil."
+      },
+      "APO10": {
+        "target": 3,
+        "ratings": {
+          "APO10.01": ["L", 3],
+          "APO10.02": ["L", 3],
+          "APO10.03": ["P", 3],
+          "APO10.04": ["P", 2]
+        },
+        "notes": "Contratos con proveedores cloud y core bancario vigentes, pero revisiones de SLA de seguridad son esporádicas."
+      },
+      "APO12": {
+        "target": 4,
+        "ratings": {
+          "APO12.01": ["L", 3],
+          "APO12.02": ["L", 3],
+          "APO12.03": ["L", 3],
+          "APO12.04": ["P", 3],
+          "APO12.05": ["P", 3]
+        },
+        "notes": "Matriz de riesgos tecnológicos integrada con Riesgo Operacional; seguimiento a planes de mitigación con retrasos."
+      },
+      "APO13": {
+        "target": 4,
+        "ratings": {
+          "APO13.01": ["P", 3],
+          "APO13.02": ["P", 2],
+          "APO13.03": ["P", 2]
+        },
+        "notes": "BRECHA CRÍTICA: SGSI en proceso de adecuación a ISO 27001:2022 y reglamento SBS; plan de tratamiento incompleto para canales digitales."
+      },
+      "BAI02": {
+        "target": 3,
+        "ratings": {
+          "BAI02.01": ["L", 3],
+          "BAI02.02": ["L", 3],
+          "BAI02.03": ["P", 3],
+          "BAI02.04": ["L", 3]
+        },
+        "notes": "Historias de usuario y requerimientos funcionales documentados; falta incluir criterios de seguridad desde el diseño."
+      },
+      "BAI06": {
+        "target": 4,
+        "ratings": {
+          "BAI06.01": ["P", 2],
+          "BAI06.02": ["N", 2],
+          "BAI06.03": ["P", 2],
+          "BAI06.04": ["P", 2]
+        },
+        "notes": "BRECHA CRÍTICA: Despliegues de emergencia en Banca Digital ejecutados sin comité CAB formal ni pruebas verificadas de rollback."
+      },
+      "BAI10": {
+        "target": 3,
+        "ratings": {
+          "BAI10.01": ["P", 2],
+          "BAI10.02": ["P", 2],
+          "BAI10.03": ["P", 2],
+          "BAI10.04": ["N", 2]
+        },
+        "notes": "Inventario parcial de servidores y microservicios; CMDB desactualizada respecto a ambientes cloud y APIs de pagos."
+      },
+      "DSS01": {
+        "target": 3,
+        "ratings": {
+          "DSS01.01": ["L", 3],
+          "DSS01.02": ["L", 3],
+          "DSS01.03": ["L", 3],
+          "DSS01.04": ["F", 3]
+        },
+        "notes": "Operación diaria de centro de datos y monitoreo de infraestructura estables con turnos 24x7."
+      },
+      "DSS02": {
+        "target": 3,
+        "ratings": {
+          "DSS02.01": ["F", 3],
+          "DSS02.02": ["F", 3],
+          "DSS02.03": ["L", 3],
+          "DSS02.04": ["L", 3]
+        },
+        "notes": "Mesa de ayuda con herramienta ITSM madura, clasificación de prioridades y cumplimiento SLA superior al 91%."
+      },
+      "DSS04": {
+        "target": 4,
+        "ratings": {
+          "DSS04.01": ["L", 3],
+          "DSS04.02": ["P", 2],
+          "DSS04.03": ["P", 2],
+          "DSS04.04": ["N", 2],
+          "DSS04.05": ["P", 2]
+        },
+        "notes": "BRECHA CRÍTICA: BIA y DRP documentados hace 18 meses, pero sin simulacro integral de conmutación en sitio alterno ni validación de RTO/RPO."
+      },
+      "DSS05": {
+        "target": 4,
+        "ratings": {
+          "DSS05.01": ["L", 3],
+          "DSS05.02": ["L", 3],
+          "DSS05.03": ["P", 2],
+          "DSS05.04": ["P", 2],
+          "DSS05.05": ["P", 2]
+        },
+        "notes": "BRECHA ALTA: Revisión de accesos privilegiados manual y parcial; correlación SIEM pendiente de integrar APIs de Banca Móvil."
+      },
+      "MEA01": {
+        "target": 3,
+        "ratings": {
+          "MEA01.01": ["L", 3],
+          "MEA01.02": ["L", 3],
+          "MEA01.03": ["P", 3],
+          "MEA01.04": ["P", 3]
+        },
+        "notes": "Indicadores operativos reportados mensualmente; falta tablero consolidado de cumplimiento y desempeño de gobierno."
+      },
+      "MEA03": {
+        "target": 4,
+        "ratings": {
+          "MEA03.01": ["F", 4],
+          "MEA03.02": ["L", 3],
+          "MEA03.03": ["L", 3]
+        },
+        "notes": "Matriz de cumplimiento SBS (Resolución N.° 504-2021 y Ley de Protección de Datos) monitoreada con auditoría interna."
+      }
+    },
+    "evidences": [
+      {
+        "objective_code": "EDM01",
+        "title": "Acta del Comité de Gobierno de TI — Q3 2026",
+        "evidence_type": "record",
+        "reference_url": "https://intranet.finamazonica.pe/gobierno/actas/CGTI-2026-Q3.pdf",
+        "notes": "Aprobación de lineamientos de gobierno digital y presupuesto de modernización."
+      },
+      {
+        "objective_code": "APO01",
+        "title": "Manual de Políticas Generales de Seguridad y TI v3.2",
+        "evidence_type": "policy",
+        "reference_url": "https://intranet.finamazonica.pe/normativa/POL-TI-001-v3.2.pdf",
+        "notes": "Vigente y aprobado por Gerencia General; pendiente anexar matriz RACI de squads digitales."
+      },
+      {
+        "objective_code": "APO12",
+        "title": "Matriz Corporativa de Riesgos Tecnológicos y Cibernéticos 2026",
+        "evidence_type": "document",
+        "reference_url": "https://intranet.finamazonica.pe/riesgos/matriz-riesgos-ti-2026.xlsx",
+        "notes": "Incluye 42 escenarios evaluados con probabilidad, impacto y controles mitigantes."
+      },
+      {
+        "objective_code": "APO13",
+        "title": "Informe de Diagnóstico de Brechas SGSI (ISO 27001 / SBS 504-2021)",
+        "evidence_type": "document",
+        "reference_url": "https://intranet.finamazonica.pe/seguridad/gap-sgsi-2026.pdf",
+        "notes": "Identifica controles pendientes en gestión de identidad, cifrado en tránsito y terceros."
+      },
+      {
+        "objective_code": "BAI06",
+        "title": "Registro de Pases a Producción — Canal Banca Digital (Jul–Oct 2026)",
+        "evidence_type": "system_log",
+        "reference_url": "https://devops.finamazonica.pe/auditoria/cambios-2026-q3",
+        "notes": "Se evidencian 7 cambios de emergencia sin acta CAB previa y 2 incidentes por rollback incompleto."
+      },
+      {
+        "objective_code": "BAI10",
+        "title": "Exportación de Inventario de Activos e Infraestructura Cloud",
+        "evidence_type": "record",
+        "reference_url": "https://cmdb.finamazonica.pe/export/activos-oct-2026.csv",
+        "notes": "Cubre el 68% de servicios productivos; faltan dependencias de microservicios de pagos."
+      },
+      {
+        "objective_code": "DSS02",
+        "title": "Reporte Mensual de SLA Mesa de Servicios ITSM — Octubre 2026",
+        "evidence_type": "document",
+        "reference_url": "https://itsm.finamazonica.pe/reportes/sla-oct-2026.pdf",
+        "notes": "Cumplimiento promedio de 92.4% en incidentes P1/P2 y satisfacción usuaria de 4.4/5."
+      },
+      {
+        "objective_code": "DSS04",
+        "title": "Plan de Continuidad Tecnológica (DRP) y BIA v2.0",
+        "evidence_type": "policy",
+        "reference_url": "https://intranet.finamazonica.pe/continuidad/DRP-TI-v2.0.pdf",
+        "notes": "Documento aprobado, sin evidencia de simulacro completo en los últimos 12 meses."
+      },
+      {
+        "objective_code": "DSS05",
+        "title": "Reporte Trimestral de Vulnerabilidades y Logs SIEM (Q3 2026)",
+        "evidence_type": "system_log",
+        "reference_url": "https://soc.finamazonica.pe/reportes/siem-q3-2026.pdf",
+        "notes": "14 vulnerabilidades altas en remediación; pendiente onboarding de logs de API Gateway."
+      },
+      {
+        "objective_code": "MEA03",
+        "title": "Matriz de Cumplimiento Normativo SBS — Seguridad de la Información y Ciberseguridad",
+        "evidence_type": "document",
+        "reference_url": "https://intranet.finamazonica.pe/cumplimiento/matriz-sbs-504-2026.pdf",
+        "notes": "Seguimiento semestral presentado a Oficialía de Cumplimiento y Auditoría Interna."
+      }
+    ],
+    "actions": [
+      {
+        "objective_code": "BAI06",
+        "finding_title": "Cambios de emergencia en Banca Digital sin autorización CAB ni plan de reversión probado",
+        "finding_detail": "Durante el Q3 2026 se ejecutaron 7 cambios de emergencia sin aprobación previa ni validación formal de rollback, generando 2 interrupciones breves en el canal móvil.",
+        "action_title": "Implementar flujo obligatorio de Comité de Cambios (CAB) y gates automatizados CI/CD",
+        "action_description": "Exigir ticket aprobado, evaluación de impacto, plan de rollback validado en QA y revisión post-implementación en 48h para todo cambio de emergencia.",
+        "priority": "critical",
+        "status": "in_progress",
+        "responsible": "Jefe de Ingeniería y DevSecOps",
+        "due_date": "2027-02-15",
+        "progress": 45,
+        "gap_at_creation": 2.85
+      },
+      {
+        "objective_code": "DSS04",
+        "finding_title": "Ausencia de simulacros anuales de contingencia tecnológica y validación de RTO/RPO",
+        "finding_detail": "El DRP y BIA no han sido ejercitados en un failover real en más de 18 meses, exponiendo la continuidad del core financiero y canales digitales.",
+        "action_title": "Ejecutar simulacro integral de conmutación DRP y actualizar pruebas trimestrales de backups",
+        "action_description": "Programar ejercicio completo hacia sitio alterno con medición de RTO (<=2h) y RPO (<=15m), levantar acta de lecciones aprendidas y automatizar verificación de respaldos.",
+        "priority": "critical",
+        "status": "in_progress",
+        "responsible": "Jefe de Infraestructura y Continuidad Operativa",
+        "due_date": "2027-02-28",
+        "progress": 30,
+        "gap_at_creation": 2.42
+      },
+      {
+        "objective_code": "APO13",
+        "finding_title": "SGSI con brechas de adecuación regulatoria en canales digitales y tratamiento de riesgos",
+        "finding_detail": "El Sistema de Gestión de Seguridad de la Información no cubre de forma homogénea los nuevos microservicios de banca móvil ni cuenta con revisión periódica de eficacia.",
+        "action_title": "Completar plan de tratamiento de riesgos SGSI alineado a SBS N.° 504-2021 e ISO 27001",
+        "action_description": "Cerrar brechas priorizadas del SGSI, formalizar indicadores KRI de ciberseguridad para el Directorio y ejecutar auditoría interna pre-certificación.",
+        "priority": "critical",
+        "status": "in_progress",
+        "responsible": "Oficial de Seguridad de la Información (CISO)",
+        "due_date": "2027-03-20",
+        "progress": 55,
+        "gap_at_creation": 2.48
+      },
+      {
+        "objective_code": "DSS05",
+        "finding_title": "Control parcial de accesos privilegiados y cobertura incompleta del monitoreo SIEM",
+        "finding_detail": "Las recertificaciones de cuentas privilegiadas se realizan manualmente y las APIs de Banca Móvil aún no correlacionan alertas en tiempo real en el SOC.",
+        "action_title": "Desplegar PAM/MFA para accesos privilegiados e integrar APIs de Banca Digital al SIEM",
+        "action_description": "Incorporar 100% de cuentas administrativas en bóveda PAM con MFA obligatorio, recertificación trimestral automatizada e integración de logs críticos al SOC 24x7.",
+        "priority": "high",
+        "status": "in_progress",
+        "responsible": "Líder de Operaciones de Seguridad (SOC)",
+        "due_date": "2027-03-31",
+        "progress": 40,
+        "gap_at_creation": 2.04
+      },
+      {
+        "objective_code": "BAI10",
+        "finding_title": "CMDB desactualizada sin trazabilidad de dependencias en nube y microservicios",
+        "finding_detail": "La falta de línea base actualizada dificulta evaluar el impacto real antes de aprobar cambios y retrasa el diagnóstico de incidentes mayores.",
+        "action_title": "Automatizar descubrimiento de elementos de configuración (CI) y mapa de dependencias",
+        "action_description": "Conectar agentes de descubrimiento en nube/on-premise con la CMDB e integrar la verificación de CIs al proceso de gestión de cambios (BAI06).",
+        "priority": "high",
+        "status": "pending",
+        "responsible": "Coordinador de Arquitectura e Infraestructura",
+        "due_date": "2027-04-15",
+        "progress": 15,
+        "gap_at_creation": 1.9
+      },
+      {
+        "objective_code": "APO12",
+        "finding_title": "Retrasos en el cierre de planes de mitigación de riesgos tecnológicos",
+        "finding_detail": "El 35% de los riesgos tecnológicos medios y altos exceden su fecha comprometida de mitigación sin escalamiento automático al Comité de Riesgos.",
+        "action_title": "Implementar seguimiento mensual de KRI y escalamiento automático en Comité de Riesgos",
+        "action_description": "Definir umbrales de tolerancia, alertas tempranas de vencimiento y reporte ejecutivo consolidado al Comité Integral de Riesgos.",
+        "priority": "high",
+        "status": "in_progress",
+        "responsible": "Gerente de Riesgo Operacional y Tecnológico",
+        "due_date": "2027-03-10",
+        "progress": 60,
+        "gap_at_creation": 1.62
+      },
+      {
+        "objective_code": "APO10",
+        "finding_title": "Evaluación esporádica de cláusulas de ciberseguridad y SLA de proveedores críticos",
+        "finding_detail": "Los proveedores de nube y procesamiento de pagos no cuentan con auditoría anual de cumplimiento de controles de seguridad ni planes de salida probados.",
+        "action_title": "Establecer evaluación anual de riesgos y cumplimiento SLA para proveedores críticos de TI",
+        "action_description": "Aplicar cuestionario de diligencia debida, revisar reportes SOC 2 Type II y exigir planes de continuidad a los 6 proveedores críticos.",
+        "priority": "medium",
+        "status": "pending",
+        "responsible": "Jefe de Gestión de Proveedores y Compras TI",
+        "due_date": "2027-05-15",
+        "progress": 10,
+        "gap_at_creation": 1.12
+      },
+      {
+        "objective_code": "EDM01",
+        "finding_title": "Seguimiento parcial de métricas de gobierno de TI en el Comité de Directorio",
+        "finding_detail": "El Comité de Gobierno de TI sesiona regularmente, pero requiere un tablero estandarizado de madurez COBIT y cierre de brechas para toma de decisiones.",
+        "action_title": "Institucionalizar tablero trimestral de Gobierno de TI basado en GOBERNATIK",
+        "action_description": "Incorporar el informe ejecutivo COBIT 2019 como insumo obligatorio en las sesiones trimestrales del Comité de Gobierno de TI.",
+        "priority": "medium",
+        "status": "completed",
+        "responsible": "Gerente de Tecnologías de la Información (CIO)",
+        "due_date": "2027-01-30",
+        "progress": 100,
+        "gap_at_creation": 1.55
+      }
+    ]
+  }
+}

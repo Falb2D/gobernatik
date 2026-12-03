@@ -1,0 +1,77 @@
+name: Integración continua
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bloque-00:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: frontend/.nvmrc
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          version: "0.13.6"
+
+      - name: Preparar el entorno de CI
+        run: |
+          umask 077
+          django_key=$(openssl rand -hex 32)
+          postgres_key=$(openssl rand -hex 32)
+          printf 'DJANGO_SECRET_KEY=%s\nPOSTGRES_PASSWORD=%s\n' "$django_key" "$postgres_key" > .env
+
+      - name: Revisar y probar el frontend
+        working-directory: frontend
+        run: |
+          npm ci --engine-strict
+          npm run lint
+          npm run format:check
+          npm test
+
+      - name: Revisar y probar el backend
+        working-directory: backend
+        run: |
+          uv sync --locked
+          uv run --locked ruff check .
+          uv run --locked --env-file ../.env pytest
+
+      - name: Compilar y arrancar los servicios
+        run: |
+          docker compose config --quiet
+          docker compose up --build --wait --wait-timeout 120
+          docker compose exec -T backend python manage.py check
+          docker compose exec -T backend python manage.py migrate --noinput
+          docker compose exec -T backend tesseract --list-langs | grep -x spa
+          docker compose exec -T backend weasyprint --info
+
+      - name: Verificar PostgreSQL y sus extensiones
+        run: |
+          result=$(docker compose exec -T db sh -c 'exec psql -X -v ON_ERROR_STOP=1 -U "$POSTGRES_USER" -d "$POSTGRES_DB" -At' <<'SQL'
+          SELECT current_setting('server_version_num')::int / 10000 = 18
+            AND (SELECT count(*) FROM pg_extension WHERE extname IN ('vector', 'pg_trgm', 'unaccent')) = 3
+            AND vector_dims('[1,2]'::vector) = 2
+            AND similarity('gobernatik', 'gobernatik') = 1
+            AND to_tsvector('spanish', unaccent('tecnología')) @@ plainto_tsquery('spanish', 'tecnologia');
+          SQL
+          )
+          test "$result" = t
+
+      - name: Probar la conexión desde el navegador
+        working-directory: frontend
+        run: |
+          npm exec -- playwright install --with-deps chromium
+          npm run test:e2e
+
+      - name: Detener servicios
+        if: always()
+        run: test ! -f .env || docker compose down
